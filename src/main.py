@@ -9,6 +9,7 @@ from cogs.fun import Fun as FunCog
 from cogs.invite_check import InviteCheck as InviteCheckCog
 from cogs.leave_message import LeaveMessage as LeaveMessageCog
 from cogs.media_rate import MediaRate as MediaRateCog
+from cogs.mention_alert import MentionAlert as MentionAlertCog
 from cogs.message_logging import MessageLogging as MessageLoggingCog
 from cogs.suggestions import Suggestions as SuggestionsCog
 from cogs.voice_channel_hoist import VoiceChannelHoist as VoiceChannelHoistCog
@@ -55,6 +56,7 @@ async def post_init():
     await bot.client.add_cog(SuggestionsCog(bot))
     await bot.client.add_cog(VoiceChannelHoistCog(bot))
     await bot.client.add_cog(FunCog(bot))
+    await bot.client.add_cog(MentionAlertCog(bot))
 
 
 async def config():
