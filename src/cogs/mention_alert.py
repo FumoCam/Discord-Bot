@@ -179,8 +179,8 @@ class MentionAlert(commands.Cog):
             return
         if message.guild is None:
             return  # DMs
-        if message.author.bot or message.author.id == self.user_id:
-            return  # Bots, webhooks (including our own alerts), and the user pinging themselves
+        if message.author.bot:
+            return  # Bots, webhooks (including our own alerts)
 
         ping_kind = self.get_ping_kind(message)
         if ping_kind is None:
